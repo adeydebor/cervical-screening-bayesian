@@ -2,7 +2,7 @@
 
 **Bayesian logistic regression with posterior g-computation, 2024 BRFSS**
 
-How far apart are racial and ethnic groups in being up to date with cervical cancer screening, and how much of the gap remains among insured and uninsured women? I fit the models in brms/Stan and report standardized probabilities and risk differences. Those answer the question on the scale people use, rather than as odds ratios.
+How far apart are racial and ethnic groups in being up to date with cervical cancer screening, and how much of the gap remains among insured and uninsured women? I fit the models in brms/Stan and report standardized probabilities and risk differences.
 
 ![Standardized screening probabilities and risk differences by insurance](figures/fig1_screening_disparities.png)
 
